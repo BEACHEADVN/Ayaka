@@ -2,15 +2,15 @@
 set -eu
 
 GKI_ROOT=$(pwd)
-OWNER="KernelSU-Next"
-REPO="$OWNER"
+OWNER="BEACHEADVN"
+REPO="Ayaka"
 
 display_usage() {
     echo "Usage: $0 [--cleanup | <commit-or-tag>]"
     echo "  --cleanup:              Cleans up previous modifications made by the script."
-    echo "  <commit-or-tag>:        Sets up or updates the KernelSU-Next to specified tag or commit."
+    echo "  <commit-or-tag>:        Sets up or updates the Ayaka to specified tag or commit."
     echo "  -h, --help:             Displays this usage information."
-    echo "  (no args):              Sets up or updates the KernelSU-Next environment to the latest tagged version."
+    echo "  (no args):              Sets up or updates the Ayaka environment to the latest tagged version."
 }
 
 initialize_variables() {
